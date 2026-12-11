@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class FastFoodOrdering {
     public static void main(String[] args) {
         Scanner input = new Scanner(System.in);
-
+// edit
         FoodItem[][] menus = {
             {
                 new EntreeMeal(
